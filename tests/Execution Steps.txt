@@ -1,0 +1,17 @@
+Following are the steps to execute test cases (Tests) in playwright using javascript.
+Editor used: Visual Studio.
+
+1. Save test cases written in file named: HierFullStackApp.spec.js
+2. Open terminal to runn your test cases:
+3. Type following commands:
+	npx playwright test ---> if want to run all test cases parralelly
+	npx playwright test tests/filename   --->runs specific file and test which is written under tests folder of explorer
+	npx playwright test tests/filename --headed   ---> runs tests in UI mode not in headless mode Default)
+	npx playwright test tests/filename --headed --project=chromium    --->runs tests only in one chrome browser
+
+Ex: npx playwright test tests/HierFullStackApp.spec.js --headed --project=chromium
+
+This will run test case on chrome browser in UI mode.
+
+If want to get screenshots and video for evidences you can use plugins in package.config.js and package.json 
+present in explorer window under project
